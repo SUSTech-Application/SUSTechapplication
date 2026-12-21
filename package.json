@@ -24,7 +24,7 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@modyfi/vite-plugin-yaml": "^1.1.1",
-    "@trivago/prettier-plugin-sort-imports": "^6.0.0",
+    "@trivago/prettier-plugin-sort-imports": "^7.0.0",
     "@types/ajv": "^1.0.4",
     "@types/node": "^26.1.2",
     "@vue/tsconfig": "^0.9.1",
